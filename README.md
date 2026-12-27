@@ -2,7 +2,7 @@
 
 This is your own private repository for Lab 1. Do your work here, and push to submit.
 
-**[Open the Lab 1 instructions](https://github.com/bgsu-robo3232/course-materials/blob/main/labs/lab01.md)**
+**[Open the Lab 1 instructions](https://github.com/bgsu-robo3232/course-materials/blob/main/labs/lab01_README.md)**
 
 ## Your files
 
